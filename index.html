@@ -1452,8 +1452,18 @@
 
     /* the Introduction's list of works, in three groups, each under a small
        capitalised label */
+    /* in a silver box with slightly rounded corners */
     .article-body .works-list {
       margin: 56px 0;
+      padding: 40px 44px;
+      border-radius: 10px;
+      background: color-mix(in srgb, var(--canvas-ink) 6%, var(--canvas-bg));
+    }
+
+    @media (max-width: 600px) {
+      .article-body .works-list {
+        padding: 28px 22px;
+      }
     }
 
     .article-body .works-list > .list-cat:first-child {
