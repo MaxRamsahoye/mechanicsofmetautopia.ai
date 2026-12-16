@@ -378,6 +378,39 @@
       border-top: none;
     }
 
+    /* a group within a category: a small capitalised label over its works
+       (not counted as a work) */
+    .bibliography li.bib-sub {
+      margin: 30px 0 12px;
+      font-family: var(--mono-caps);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      white-space: normal;
+    }
+
+    .sources > .source-subsection {
+      padding: 72px 0 0;
+      border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+    }
+
+    .source-subsection h3 {
+      margin: 0;
+      font-family: var(--mono-caps);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .sources > .source-subsection + .source {
+      padding-top: 40px;
+      border-top: none;
+    }
+
     /* works a source is derived from, indented beneath it */
     .source-roots {
       list-style: none;
@@ -438,19 +471,22 @@
     <ol class="bibliography bibliography-section" aria-label="Meta-Utopia &amp; Pluralism">
       <li><a class="bib-jump" href="#nozick" aria-label="Go to the entry"></a>Robert Nozick <em><a href="https://iep.utm.edu/noz-poli/#:~:text=Instead%2C%20he%20turns,of%20cultural%20relativism." target="_blank" rel="noopener">Anarchy, State, and Utopia</a></em> (1974)</li>
       <li><a class="bib-jump" href="#hanson-garden" aria-label="Go to the entry"></a>Robin Hanson <em><a href="https://www.overcomingbias.com/p/utopias-garden-world-and-wallhtml" target="_blank" rel="noopener">Utopia&rsquo;s Garden, World, and Wall</a></em> (2020)</li>
+      <li class="bib-sub" aria-hidden="true">Political</li>
       <li><a class="bib-jump" href="#alexander" aria-label="Go to the entry"></a>Scott Alexander <em><a href="https://slatestarcodex.com/2014/06/07/archipelago-and-atomic-communitarianism/" target="_blank" rel="noopener">Archipelago &amp; Atomic Communitarianism</a></em> (2014)</li>
+      <li><a class="bib-jump" href="#karnofsky-utopia" aria-label="Go to the entry"></a>Holden Karnofsky <em><a href="https://www.cold-takes.com/why-describing-utopia-goes-badly/" target="_blank" rel="noopener">Why Describing Utopia Goes Badly</a></em> (2021)</li>
+      <li><a class="bib-jump" href="#crawford-manifesto" aria-label="Go to the entry"></a>Jason Crawford <em><a href="https://newsletter.rootsofprogress.org/p/the-unlimited-horizon-part-2" target="_blank" rel="noopener">The Techno-Humanist Manifesto</a></em> (2025)</li>
+      <li class="long"><a class="bib-jump" href="#gabriel-alignment" aria-label="Go to the entry"></a>Iason Gabriel <em><a href="https://link.springer.com/article/10.1007/s11023-020-09539-2" target="_blank" rel="noopener">Artificial Intelligence, Values, and Alignment</a></em> (2020)</li>
+      <li class="bib-sub" aria-hidden="true">Plurality</li>
+      <li class="long"><a class="bib-jump" href="#agnew" aria-label="Go to the entry"></a>Agnew <em><a href="https://youtu.be/BdBviVWhar8?si=jhwHIX1sFcsAn0wE" target="_blank" rel="noopener">Experimental Societies: Prototyping Social Structures for the Future</a></em> (2019)</li>
       <li class="long"><a class="bib-jump" href="#duettmann-gaming" aria-label="Go to the entry"></a>Allison Duettmann <em><a href="https://www.lesswrong.com/s/9SJM9cdgapDybPksi" target="_blank" rel="noopener">Gaming the Future: Technologies for Intelligent Voluntary Cooperation</a></em> (2022)</li>
       <li class="long"><a class="bib-jump" href="#tang" aria-label="Go to the entry"></a>Audrey Tang &amp; E. Glen Weyl <em><a href="https://www.plurality.institute/blog-posts/book-launch-plurality-the-future-of-collaborative-technology-and-democracy-by-e-glen-weyl-audrey-tang-and-the-plurality-community" target="_blank" rel="noopener">Plurality: The Future of Collaborative Technology and Democracy</a></em> (2024)</li>
       <li class="long"><a class="bib-jump" href="#sahoo-memetic-capture" aria-label="Go to the entry"></a>Subramanyam Sahoo <em><a href="https://arxiv.org/html/2606.07802v1" target="_blank" rel="noopener">Memetic Capture: A Pluralistic Policy Framework for Governing AI-Driven Cultural Disempowerment</a></em> (2026)</li>
       <li><a class="bib-jump" href="#buterin" aria-label="Go to the entry"></a>Vitalik Buterin <em><a href="https://vitalik.eth.limo/general/2025/12/17/societies.html" target="_blank" rel="noopener">Let a Thousand Societies Bloom</a></em> (2025)</li>
-      <li class="long"><a class="bib-jump" href="#agnew" aria-label="Go to the entry"></a>Agnew <em><a href="https://youtu.be/BdBviVWhar8?si=jhwHIX1sFcsAn0wE" target="_blank" rel="noopener">Experimental Societies: Prototyping Social Structures for the Future</a></em> (2019)</li>
-      <li><a class="bib-jump" href="#mccoy" aria-label="Go to the entry"></a>Vie McCoy <em><a href="https://vie.wiki/possible-futures/the-multipolar-singularity" target="_blank" rel="noopener">The Multipolar Singularity</a></em> (2026)</li>
-      <li class="long"><a class="bib-jump" href="#delaney-taylor" aria-label="Go to the entry"></a>Delaney &amp; Taylor <em><a href="https://www.forethought.org/research/nightwatchmen" target="_blank" rel="noopener">A Nightwatchman on Every Probe: Superintelligent Surveillance to Prevent Galactic Anarchy</a></em> (2026)</li>
-      <li><a class="bib-jump" href="#macaskill-saturation" aria-label="Go to the entry"></a>Will MacAskill <em><a href="https://www.forethought.org/research/the-saturation-view" target="_blank" rel="noopener">The Saturation View</a></em> (2026)</li>
-      <li><a class="bib-jump" href="#crawford-manifesto" aria-label="Go to the entry"></a>Jason Crawford <em><a href="https://newsletter.rootsofprogress.org/p/the-unlimited-horizon-part-2" target="_blank" rel="noopener">The Techno-Humanist Manifesto</a></em> (2025)</li>
-      <li><a class="bib-jump" href="#karnofsky-utopia" aria-label="Go to the entry"></a>Holden Karnofsky <em><a href="https://www.cold-takes.com/why-describing-utopia-goes-badly/" target="_blank" rel="noopener">Why Describing Utopia Goes Badly</a></em> (2021)</li>
-      <li class="long"><a class="bib-jump" href="#gabriel-alignment" aria-label="Go to the entry"></a>Iason Gabriel <em><a href="https://link.springer.com/article/10.1007/s11023-020-09539-2" target="_blank" rel="noopener">Artificial Intelligence, Values, and Alignment</a></em> (2020)</li>
+      <li class="bib-sub" aria-hidden="true">Post-AGI</li>
       <li class="long"><a class="bib-jump" href="#oesterheld-mwc" aria-label="Go to the entry"></a>Caspar Oesterheld <em><a href="https://longtermrisk.org/research/multiverse-wide-cooperation-via-correlated-decision-making/" target="_blank" rel="noopener">Multiverse-wide Cooperation via Correlated Decision Making</a></em> (2017)</li>
+      <li><a class="bib-jump" href="#macaskill-saturation" aria-label="Go to the entry"></a>Will MacAskill <em><a href="https://www.forethought.org/research/the-saturation-view" target="_blank" rel="noopener">The Saturation View</a></em> (2026)</li>
+      <li class="long"><a class="bib-jump" href="#delaney-taylor" aria-label="Go to the entry"></a>Delaney &amp; Taylor <em><a href="https://www.forethought.org/research/nightwatchmen" target="_blank" rel="noopener">A Nightwatchman on Every Probe: Superintelligent Surveillance to Prevent Galactic Anarchy</a></em> (2026)</li>
+      <li><a class="bib-jump" href="#mccoy" aria-label="Go to the entry"></a>Vie McCoy <em><a href="https://vie.wiki/possible-futures/the-multipolar-singularity" target="_blank" rel="noopener">The Multipolar Singularity</a></em> (2026)</li>
       <li><a class="bib-jump" href="#banks" aria-label="Go to the entry"></a>Iain M. Banks <em><a href="https://theculture.adactio.com/" target="_blank" rel="noopener">A Few Notes on The Culture</a></em> (1994)</li>
     </ol>
     <h2 class="bibliography-heading">Macrostrategy &amp; Existential Risk<span class="cat-count"></span></h2>
@@ -517,12 +553,42 @@
         <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>, <a class="plain-link" href="../#mechanics">1. The Mechanics of Meta-Utopia</a>.</p>
         <p class="source-link"><a href="https://www.overcomingbias.com/p/utopias-garden-world-and-wallhtml" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
       </li>
+      <li class="source-subsection"><h3>Political</h3></li>
       <li class="source" id="alexander">
         <p class="source-author">Scott Alexander</p>
         <p class="source-work">Archipelago &amp; Atomic Communitarianism</p>
         <p class="source-detail">2014</p>
         <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>.</p>
         <p class="source-link"><a href="https://slatestarcodex.com/2014/06/07/archipelago-and-atomic-communitarianism/" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
+      </li>
+      <li class="source" id="karnofsky-utopia">
+        <p class="source-author">Holden Karnofsky</p>
+        <p class="source-work">Why Describing Utopia Goes Badly</p>
+        <p class="source-detail">2021</p>
+        <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>.</p>
+        <p class="source-link"><a href="https://www.cold-takes.com/why-describing-utopia-goes-badly/" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
+      </li>
+      <li class="source" id="crawford-manifesto">
+        <p class="source-author">Jason Crawford</p>
+        <p class="source-work">The Techno-Humanist Manifesto</p>
+        <p class="source-detail">2025</p>
+        <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>.</p>
+        <p class="source-link"><a href="https://newsletter.rootsofprogress.org/p/the-unlimited-horizon-part-2" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
+      </li>
+      <li class="source" id="gabriel-alignment">
+        <p class="source-author">Iason Gabriel</p>
+        <p class="source-work">Artificial Intelligence, Values, and Alignment</p>
+        <p class="source-detail">2020</p>
+        <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>.</p>
+        <p class="source-link"><a href="https://link.springer.com/article/10.1007/s11023-020-09539-2" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
+      </li>
+      <li class="source-subsection"><h3>Plurality</h3></li>
+      <li class="source" id="agnew">
+        <p class="source-author">Agnew</p>
+        <p class="source-work">Experimental Societies: Prototyping Social Structures for the Future</p>
+        <p class="source-detail">2019</p>
+        <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>.</p>
+        <p class="source-link"><a href="https://youtu.be/BdBviVWhar8?si=jhwHIX1sFcsAn0wE" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
       </li>
       <li class="source" id="duettmann-gaming">
         <p class="source-author">Allison Duettmann</p>
@@ -552,26 +618,13 @@
         <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>.</p>
         <p class="source-link"><a href="https://vitalik.eth.limo/general/2025/12/17/societies.html" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
       </li>
-      <li class="source" id="agnew">
-        <p class="source-author">Agnew</p>
-        <p class="source-work">Experimental Societies: Prototyping Social Structures for the Future</p>
-        <p class="source-detail">2019</p>
+      <li class="source-subsection"><h3>Post-AGI</h3></li>
+      <li class="source" id="oesterheld-mwc">
+        <p class="source-author">Caspar Oesterheld</p>
+        <p class="source-work">Multiverse-wide Cooperation via Correlated Decision Making</p>
+        <p class="source-detail">Center on Long-Term Risk, 2017</p>
         <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>.</p>
-        <p class="source-link"><a href="https://youtu.be/BdBviVWhar8?si=jhwHIX1sFcsAn0wE" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
-      </li>
-      <li class="source" id="mccoy">
-        <p class="source-author">Vie McCoy</p>
-        <p class="source-work">The Multipolar Singularity</p>
-        <p class="source-detail">2026</p>
-        <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>.</p>
-        <p class="source-link"><a href="https://vie.wiki/possible-futures/the-multipolar-singularity" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
-      </li>
-      <li class="source" id="delaney-taylor">
-        <p class="source-author">Delaney &amp; Taylor</p>
-        <p class="source-work">A Nightwatchman on Every Probe: Superintelligent Surveillance to Prevent Galactic Anarchy</p>
-        <p class="source-detail">2026</p>
-        <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>.</p>
-        <p class="source-link"><a href="https://www.forethought.org/research/nightwatchmen" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
+        <p class="source-link"><a href="https://longtermrisk.org/research/multiverse-wide-cooperation-via-correlated-decision-making/" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
       </li>
       <li class="source" id="macaskill-saturation">
         <p class="source-author">Will MacAskill</p>
@@ -580,33 +633,19 @@
         <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>.</p>
         <p class="source-link"><a href="https://www.forethought.org/research/the-saturation-view" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
       </li>
-      <li class="source" id="crawford-manifesto">
-        <p class="source-author">Jason Crawford</p>
-        <p class="source-work">The Techno-Humanist Manifesto</p>
-        <p class="source-detail">2025</p>
+      <li class="source" id="delaney-taylor">
+        <p class="source-author">Delaney &amp; Taylor</p>
+        <p class="source-work">A Nightwatchman on Every Probe: Superintelligent Surveillance to Prevent Galactic Anarchy</p>
+        <p class="source-detail">2026</p>
         <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>.</p>
-        <p class="source-link"><a href="https://newsletter.rootsofprogress.org/p/the-unlimited-horizon-part-2" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
+        <p class="source-link"><a href="https://www.forethought.org/research/nightwatchmen" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
       </li>
-      <li class="source" id="karnofsky-utopia">
-        <p class="source-author">Holden Karnofsky</p>
-        <p class="source-work">Why Describing Utopia Goes Badly</p>
-        <p class="source-detail">2021</p>
+      <li class="source" id="mccoy">
+        <p class="source-author">Vie McCoy</p>
+        <p class="source-work">The Multipolar Singularity</p>
+        <p class="source-detail">2026</p>
         <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>.</p>
-        <p class="source-link"><a href="https://www.cold-takes.com/why-describing-utopia-goes-badly/" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
-      </li>
-      <li class="source" id="gabriel-alignment">
-        <p class="source-author">Iason Gabriel</p>
-        <p class="source-work">Artificial Intelligence, Values, and Alignment</p>
-        <p class="source-detail">2020</p>
-        <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>.</p>
-        <p class="source-link"><a href="https://link.springer.com/article/10.1007/s11023-020-09539-2" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
-      </li>
-      <li class="source" id="oesterheld-mwc">
-        <p class="source-author">Caspar Oesterheld</p>
-        <p class="source-work">Multiverse-wide Cooperation via Correlated Decision Making</p>
-        <p class="source-detail">Center on Long-Term Risk, 2017</p>
-        <p class="source-note">Cited in <a class="plain-link" href="../#intro">0. Introduction</a>.</p>
-        <p class="source-link"><a href="https://longtermrisk.org/research/multiverse-wide-cooperation-via-correlated-decision-making/" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
+        <p class="source-link"><a href="https://vie.wiki/possible-futures/the-multipolar-singularity" target="_blank" rel="noopener">Source <span aria-hidden="true">&nearr;</span></a></p>
       </li>
       <li class="source" id="banks">
         <p class="source-author">Iain M. Banks</p>
@@ -867,7 +906,7 @@
     // in all and in each category, at the top and down the page
     (function () {
       var cats = Array.prototype.slice.call(document.querySelectorAll('.bibliography-section'));
-      var counts = cats.map(function (c) { return c.querySelectorAll('li').length; });
+      var counts = cats.map(function (c) { return c.querySelectorAll('li:not(.bib-sub)').length; });
       document.querySelector('[data-count="all"]').textContent = counts.reduce(function (a, b) { return a + b; }, 0);
       document.querySelector('[data-count="cats"]').textContent = cats.length;
       document.querySelectorAll('.bibliography-heading .cat-count').forEach(function (el, i) { el.textContent = counts[i]; });
