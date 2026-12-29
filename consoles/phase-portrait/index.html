@@ -40,7 +40,7 @@
       if (localStorage.getItem('mm.headings') !== 'sans') document.documentElement.classList.add('serif-headings');
       // the band colour (b): midnight purple by default, or sepia, midnight blue or black
       var band = localStorage.getItem('mm.bandColour') || 'purple';
-      if (band === 'purple' || band === 'midnight' || band === 'black') document.documentElement.classList.add('band-' + band);
+      if (band !== 'black' && band !== 'white') band = 'purple'; document.documentElement.classList.add('band-' + band);
     } catch (e) {}
   </script>
   <title>Phase Portrait — Mechanics of Meta-Utopia</title>
@@ -320,6 +320,14 @@
     .ph-bar-track { height: 8px; background: color-mix(in srgb, var(--canvas-ink) 10%, transparent); }
     .ph-bar-fill { height: 100%; width: 0; transition: width 0.4s ease; }
     .ph-bar-val { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+  </style>
+  <style>
+    /* the white band (b): the light band, in white */
+    html.band-white:not([data-theme]) {
+      --inverse-bg: #ffffff !important;
+      --band-bg: #ffffff !important;
+      --inverse-bg-alt: #f2f2f2 !important;
+    }
   </style>
 </head>
 <body>

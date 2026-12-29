@@ -40,7 +40,7 @@
       if (localStorage.getItem('mm.headings') !== 'sans') document.documentElement.classList.add('serif-headings');
       // the band colour (b): midnight purple by default, or sepia, midnight blue or black
       var band = localStorage.getItem('mm.bandColour') || 'purple';
-      if (band === 'purple' || band === 'midnight' || band === 'black') document.documentElement.classList.add('band-' + band);
+      if (band !== 'black' && band !== 'white') band = 'purple'; document.documentElement.classList.add('band-' + band);
     } catch (e) {}
   </script>
   <title>Cultural Dynamics Simulator — Mechanics of Meta-Utopia</title>
@@ -483,6 +483,14 @@
       .metrics-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
       .prose-row, .dist-grid, .pie-grid { grid-template-columns: minmax(0, 1fr); }
       .card-data-container { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 56px; }
+    }
+  </style>
+  <style>
+    /* the white band (b): the light band, in white */
+    html.band-white:not([data-theme]) {
+      --inverse-bg: #ffffff !important;
+      --band-bg: #ffffff !important;
+      --inverse-bg-alt: #f2f2f2 !important;
     }
   </style>
 </head>

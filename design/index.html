@@ -39,7 +39,7 @@
       if (localStorage.getItem('mm.headings') !== 'sans') document.documentElement.classList.add('serif-headings');
       // the band colour (b): midnight purple by default, or sepia, midnight blue or black
       var band = localStorage.getItem('mm.bandColour') || 'purple';
-      if (band === 'purple' || band === 'midnight' || band === 'black') document.documentElement.classList.add('band-' + band);
+      if (band !== 'black' && band !== 'white') band = 'purple'; document.documentElement.classList.add('band-' + band);
     } catch (e) {}
   </script>
   <title>Civilisation Designer Console — Mechanics of Meta-Utopia</title>
@@ -393,6 +393,14 @@
     html:not([data-theme]) body.no-band :is(.back-arrow, .theme-toggle, .top-nav, .over-band) { --canvas-ink: #000000; --muted: #8c8c8c; --link-blue: #e36843; }
     html[data-theme="dark"] body.no-band :is(.back-arrow, .theme-toggle, .top-nav, .over-band) { --canvas-ink: #ffffff; --muted: #8c8c8c; --link-blue: #d15632; }
     @media (max-width: 640px) { .genealogy-top { --gap: 64px; } }
+  </style>
+  <style>
+    /* the white band (b): the light band, in white */
+    html.band-white:not([data-theme]) {
+      --inverse-bg: #ffffff !important;
+      --band-bg: #ffffff !important;
+      --inverse-bg-alt: #f2f2f2 !important;
+    }
   </style>
 </head>
 <body class="no-band">
